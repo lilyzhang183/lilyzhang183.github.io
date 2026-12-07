@@ -14,7 +14,7 @@ Sometimes they overlap.
 
 #### Preprints
 
-*A generalization of Molino's theory to Riemannian groupoids*, [arXiv:2609.23341](https://arxiv.org/abs/2609.23341) (2026).
+*A generalization of Molino's theory to Riemannian groupoids*, [arXiv:2609.23341](https://arxiv.org/abs/2609.23341) (2026), submitted.
 
 {% comment %}
 #### Papers in progress
