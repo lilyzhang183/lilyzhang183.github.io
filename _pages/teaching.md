@@ -8,6 +8,7 @@ nav_order: 6
 
 ##### Texas A&M University, Department of Mathematics
 
+- **Mentor** Directed Reading Program (DRP) - Introduction to Topological/Operator K-Theory, Spring 2027
 - **TA (Recitation Leader)** MATH 150 - Functions, Trigonometry and Linear Systems, Fall 2026
 
 ##### Washington University in St. Louis, Department of Mathematics
