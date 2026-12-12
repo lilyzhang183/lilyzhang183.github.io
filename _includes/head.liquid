@@ -83,6 +83,11 @@
   <script>
     initTheme();
   </script>
+{% else %}
+  <!-- Light only: theme.js is not loaded, but other page scripts still ask it for the current theme -->
+  <script>
+    let determineComputedTheme = () => "light";
+  </script>
 {% endif %}
 
 {% if page.map %}
