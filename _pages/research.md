@@ -14,14 +14,14 @@ Sometimes they overlap.
 
 #### Preprints
 
+*Discretizing the Dirac operator on $$\mathbb{R}^n$$*, [arXiv:2612.34055](https://arxiv.org/abs/2612.34055) (2026).
+
 *Group quasi-representations and stability*, [arXiv:2612.12327](https://arxiv.org/abs/2612.12327) (2026), submitted.
 
 *A generalization of Molino's theory to Riemannian groupoids*, [arXiv:2609.23341](https://arxiv.org/abs/2609.23341) (2026), submitted.
 
 {% comment %}
 #### Papers in progress
-
-*Explicit representatives for K-theory classes of Roe and localization algebras of Euclidean spaces*, in preparation.
 
 *Normal quotients and basic cohomology of blow-ups of proper Lie groupoids*, in preparation.
 
