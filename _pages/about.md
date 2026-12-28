@@ -33,3 +33,7 @@ I'm a PhD student in Mathematics at Texas A&M University, under the supervision 
 I earned my master's degree in mathematics from the Department of Mathematics at [Washington University in St. Louis](https://artsci.washu.edu/), where I was advised by Professor [Xiang Tang](https://www.math.wustl.edu/~xtang/).
 
 I'm interested in noncommutative geometry and Poisson geometry.
+
+<br>
+
+I built [Fallline](https://lilyzhang183.github.io/fallline-whistler/) 🤣😋, a terrain and route planner for Whistler Blackcomb.
