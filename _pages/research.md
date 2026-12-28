@@ -14,7 +14,7 @@ Sometimes they overlap.
 
 #### Preprints
 
-*Discretizing the Dirac operator on $$\mathbb{R}^n$$*, [arXiv:2612.34055](https://arxiv.org/abs/2612.34055) (2026).
+*Discretizing the Dirac operator on $$\mathbb{R}^n$$*, [arXiv:2612.34055](https://arxiv.org/abs/2612.34055) (2026), submitted.
 
 *Group quasi-representations and stability*, [arXiv:2612.12327](https://arxiv.org/abs/2612.12327) (2026), submitted.
 
