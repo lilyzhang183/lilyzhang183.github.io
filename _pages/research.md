@@ -28,6 +28,10 @@ Sometimes they overlap.
 *Linear holonomy and linearization of singular foliations*, in preparation.
 {% endcomment %}
 
+#### Survey
+
+[*Notes on a Counterexample to the Coarse Novikov Conjecture*]({{ '/assets/coarse-novikov-survey.pdf' | relative_url }}) (with Chenxi Wang).
+
 #### Master's thesis
 
 [*A Generalization of Molino's Theory to Riemannian Groupoids*]({{ '/assets/A%20Generalization%20of%20Molinos%20Theory%20to%20Riemannian%20Groupoids.pdf' | relative_url }}), Washington University in St. Louis, advised by Xiang Tang.
