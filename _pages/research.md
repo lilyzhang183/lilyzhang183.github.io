@@ -30,7 +30,7 @@ Sometimes they overlap.
 
 #### Survey
 
-[*Notes on a Counterexample to the Coarse Novikov Conjecture*]({{ '/assets/coarse-novikov-survey.pdf' | relative_url }}) (with Chenxi Wang).
+[*Notes on a Counterexample to the Coarse Novikov Conjecture*]({{ '/assets/coarse-novikov-survey.pdf' | relative_url }}) (with Chenxi Wang), [arXiv:2612.46773](https://arxiv.org/abs/2612.46773) (2026).
 
 #### Master's thesis
 
